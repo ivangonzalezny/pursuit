@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Join Awake — Your Energy Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="register.css" />
+</head>
+<body class="register-page">
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">A</span><span>Awake</span>
+      </a>
+      <div class="register-nav-links"><a href="about.html">About Us</a><a class="back-link" href="index.html">← Back to home</a></div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="register-hero">
+      <div class="container register-intro">
+        <p class="eyebrow"><span></span> Your Awake profile</p>
+        <h1>Tell us what your<br><em>day feels like.</em></h1>
+        <p>Answer a few quick questions about your daily habits. Your answers can be used to personalize your Awake experience.</p>
+      </div>
+    </section>
+
+    <section class="questionnaire-section">
+      <div class="container">
+        <form id="awakeRegistration" class="questionnaire">
+          <div class="form-section account-section">
+            <div class="form-section-title">
+              <span>01</span>
+              <div><h2>Create your account</h2><p>Start with the basics.</p></div>
+            </div>
+            <div class="field-grid">
+              <label>First name<input type="text" name="firstName" placeholder="Your first name" required></label>
+              <label>Email<input id="registrationEmail" type="email" name="email" placeholder="you@example.com" required></label>
+            </div>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-title">
+              <span>02</span>
+              <div><h2>Your daily energy</h2><p>Help us understand when you feel your best—and when you don't.</p></div>
+            </div>
+
+            <fieldset>
+              <legend>When do you usually feel the most tired?</legend>
+              <div class="choice-grid">
+                <label class="choice"><input type="radio" name="tiredTime" value="morning" required><span>🌅 Morning</span></label>
+                <label class="choice"><input type="radio" name="tiredTime" value="afternoon"><span>☀️ Afternoon</span></label>
+                <label class="choice"><input type="radio" name="tiredTime" value="evening"><span>🌆 Evening</span></label>
+                <label class="choice"><input type="radio" name="tiredTime" value="varies"><span>↔ It varies</span></label>
+              </div>
+            </fieldset>
+
+            <fieldset>
+              <legend>How would you describe your typical daytime energy?</legend>
+              <div class="choice-grid">
+                <label class="choice"><input type="radio" name="energyLevel" value="low" required><span>Low</span></label>
+                <label class="choice"><input type="radio" name="energyLevel" value="up-down"><span>Up & down</span></label>
+                <label class="choice"><input type="radio" name="energyLevel" value="steady"><span>Mostly steady</span></label>
+                <label class="choice"><input type="radio" name="energyLevel" value="high"><span>Usually high</span></label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-title">
+              <span>03</span>
+              <div><h2>Your habits</h2><p>A quick snapshot of sleep, drinks, food, hydration, and movement.</p></div>
+            </div>
+
+            <div class="field-grid">
+              <label>Average sleep per night
+                <select name="sleep" required>
+                  <option value="">Select</option>
+                  <option>Less than 5 hours</option>
+                  <option>5–6 hours</option>
+                  <option>6–7 hours</option>
+                  <option>7–8 hours</option>
+                  <option>More than 8 hours</option>
+                </select>
+              </label>
+              <label>Caffeinated drinks per day
+                <select name="caffeine" required>
+                  <option value="">Select</option>
+                  <option>None</option>
+                  <option>1</option>
+                  <option>2</option>
+                  <option>3</option>
+                  <option>4 or more</option>
+                </select>
+              </label>
+              <label>How often do you eat breakfast?
+                <select name="breakfast" required>
+                  <option value="">Select</option>
+                  <option>Almost never</option>
+                  <option>A few days a week</option>
+                  <option>Most days</option>
+                  <option>Every day</option>
+                </select>
+              </label>
+              <label>How would you rate your hydration?
+                <select name="hydration" required>
+                  <option value="">Select</option>
+                  <option>I often forget to drink water</option>
+                  <option>Could be better</option>
+                  <option>Pretty good</option>
+                  <option>Very consistent</option>
+                </select>
+              </label>
+            </div>
+
+            <fieldset>
+              <legend>How often are you physically active?</legend>
+              <div class="choice-grid">
+                <label class="choice"><input type="radio" name="activity" value="rarely" required><span>Rarely</span></label>
+                <label class="choice"><input type="radio" name="activity" value="1-2"><span>1–2 days/week</span></label>
+                <label class="choice"><input type="radio" name="activity" value="3-4"><span>3–4 days/week</span></label>
+                <label class="choice"><input type="radio" name="activity" value="5plus"><span>5+ days/week</span></label>
+              </div>
+            </fieldset>
+          </div>
+
+          <div class="form-section">
+            <div class="form-section-title">
+              <span>04</span>
+              <div><h2>What would you like to improve?</h2><p>Select all that apply.</p></div>
+            </div>
+            <div class="choice-grid goals">
+              <label class="choice"><input type="checkbox" name="goals" value="energy"><span>⚡ Daytime energy</span></label>
+              <label class="choice"><input type="checkbox" name="goals" value="focus"><span>✦ Focus</span></label>
+              <label class="choice"><input type="checkbox" name="goals" value="sleep"><span>☾ Sleep routine</span></label>
+              <label class="choice"><input type="checkbox" name="goals" value="caffeine"><span>☕ Less caffeine</span></label>
+              <label class="choice"><input type="checkbox" name="goals" value="hydration"><span>💧 Hydration</span></label>
+              <label class="choice"><input type="checkbox" name="goals" value="movement"><span>↗ Movement</span></label>
+            </div>
+          </div>
+
+          <div class="submit-panel">
+            <div>
+              <h2>Ready to feel more Awake?</h2>
+              <p>Submit your profile to complete the introduction.</p>
+            </div>
+            <button class="btn submit-btn" type="submit">Submit my profile →</button>
+          </div>
+          <p class="form-note">This introductory questionnaire is for general wellness personalization and is not a medical assessment.</p>
+        </form>
+
+        <div id="successPanel" class="success-panel" hidden>
+          <div class="success-icon">✓</div>
+          <h2>You're in!</h2>
+          <p>Your Awake profile has been submitted. You're ready to start building a more energized day.</p>
+          <a class="btn" href="index.html">Return to Awake</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="register.js"></script>
+</body>
+</html>
